@@ -1,0 +1,8 @@
+scores = list(map(int, input("Enter examination scores separated by spaces: ").split()))
+print("Examination Scores:", scores)
+print("First Score:", scores[0])
+print("Second Score:", scores[1])
+scores.sort()
+print("Sorted Scores:", scores)
+print("Lowest Score:", scores[0])
+print("Highest Score:", scores[-1])
